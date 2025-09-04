@@ -208,8 +208,8 @@ params:
       enable: true
       disableFeaturedImage: false
     socialNetworks:
-      github: https://github.com
-      linkedin: https://linkedin.com
+      github: https://github.com/alexnieva
+      linkedin: https://ca.linkedin.com/in/alex-nieva
       # twitter: https://x.com
 #      instagram: https://instagram.com
 #      facebook: https://facebook.com

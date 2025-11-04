@@ -182,7 +182,14 @@ params:
 #        GPA: "3.9 out of 5.0"
         content: |-
             I studied the interaction of ultrasound and near infrared scattered light for medical imaging.
-
+      - title: "Electrical Engineering"
+        school:
+          name: "Catholic University of Peru"
+          url: "https://pucp.edu/"
+        date: "1992 - 2000"
+#        GPA: "3.9 out of 5.0"
+        content: |-
+            I focused on audio and acoustics (loudspeakers and headphones).
 # #
 # #          Extracurricular Activities
 # #            - Lorem ipsum dolor sit amet consectetur adipisicing elit.

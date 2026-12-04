@@ -18,7 +18,7 @@ Menus:
 
 params:
   title: "Alex Nieva"
-  description: "Alex Nieva: music technologist, engineer and researcher in Montréal, building digital musical instruments and studying how we move to music."
+  description: "Alex Nieva: music technologist, engineer and researcher in Montréal, building digital musical instruments and studying how humans interact with them."
   # staticPath: ""  # The path to serve the static files from
   favicon: "/fav.png"
 

@@ -1,0 +1,11 @@
+{{/* Site-specific additions to <head>. This file overrides the theme's empty hook. */}}
+<style>
+    /* NIEVALABS: make the first letter (the N) a heavy oblique accent.
+       System fonts only, no downloads: Helvetica Black if installed, else Arial Black (macOS/Windows), else any bold sans. */
+    .navbar-brand::first-letter {
+        color: #e4002b; /* accent red, a guess: change freely */
+        font-family: "Helvetica Black", "Helvetica Neue", "Arial Black", Helvetica, Arial, sans-serif;
+        font-weight: 900;
+        font-style: oblique;
+    }
+</style>

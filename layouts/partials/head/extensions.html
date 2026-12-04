@@ -1,0 +1,12 @@
+{{/* Site-specific additions to <head>. This file overrides the theme's empty hook. */}}
+<style>
+    /* NIEVALABS: make the first letter (the N) black and bold, same font as the rest. */
+    .navbar-brand::first-letter {
+        color: #000;
+        font-weight: 900;
+    }
+    /* In dark mode black would disappear, so use white there. */
+    body.dark .navbar-brand::first-letter {
+        color: #fff;
+    }
+</style>

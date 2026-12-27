@@ -109,6 +109,9 @@ params:
       fontAwesomeIcons:
         - icon: fab fa-linkedin
           url: https://ca.linkedin.com/in/alex-nieva
+        # Not a Font Awesome icon: drawn from static/images/google-scholar.svg by layouts/partials/head/extensions.html
+        - icon: icon-google-scholar
+          url: https://scholar.google.ca/citations?user=PHjqQvkAAAAJ&hl=en
         - icon: fab fa-github
           url: https://github.com/alexnieva
         - icon: fab fa-researchgate

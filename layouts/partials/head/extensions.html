@@ -9,4 +9,15 @@
     body.dark .navbar-brand::first-letter {
         color: #fff;
     }
+    /* Google Scholar icon: Font Awesome doesn't have one, so use our own SVG as a stencil (mask)
+       filled with the text color. That way it matches the other icons in light and dark mode. */
+    .icon-google-scholar {
+        display: inline-block;
+        width: 1em;
+        height: 1em;
+        vertical-align: -0.125em; /* same alignment as Font Awesome icons */
+        background-color: currentColor;
+        -webkit-mask: url("/images/google-scholar.svg") center / contain no-repeat;
+        mask: url("/images/google-scholar.svg") center / contain no-repeat;
+    }
 </style>
